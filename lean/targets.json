@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-152201-E34C-InfinitelyManyFactorialsAreDivisorSums",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "de3eee8e169c94e2ee2cf3b7c34fbd0390a5756e9bc0af9484e4804dec427c2c",
+      "source": {
+        "revision": "1eca70353ed6726af656f0a33c296e1053d69954",
+        "path": "README.md",
+        "sha256": "7810628945b77f58bfdc21d7d06f3040d270adef5f81c5a4aad08d7f71be4bd8",
+        "authors": [
+          "Kevin Ford",
+          "Florian Luca",
+          "Carl Pomerance"
+        ],
+        "locator": "§5(4), second question (“How about at least infinitely often?”), PDF p. 11",
+        "prior_credit": "Ford, Luca and Pomerance ask the infinitude question in the cited passage. Their immediately preceding question asks whether every positive index other than two works. OEIS A354074 gives examples and records the stronger universal claim as a conjecture."
+      },
+      "reading": {
+        "en": {
+          "statement": "For a positive integer $b$, let $\\sigma(b)$ be the sum of its positive divisors. Are there infinitely many positive integers $k$ for which some positive integer $b$ satisfies $\\sigma(b)=k!$?",
+          "title": "Are infinitely many factorials values of the sum-of-divisors function?",
+          "value": "The target asks whether the qualifying factorial indices are unbounded. For each such index a single positive witness for the divisor sum suffices."
+        },
+        "zh": {
+          "statement": "对正整数 $b$，令 $\\sigma(b)$ 为 $b$ 的所有正因子之和。是否有无穷多个正整数 $k$，使得存在正整数 $b$ 满足 $\\sigma(b)=k!$？",
+          "title": "是否有无穷多个阶乘是因子和函数的值？",
+          "value": "这条命题刻画符合条件的阶乘指标是否无上界。对每个这样的指标，只需找到一个正整数，其因子和等于对应的阶乘。"
+        }
+      }
+    }
+  }
 }
